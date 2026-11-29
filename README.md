@@ -67,10 +67,6 @@ flowchart TD
 
 ### The robot
 
-![Side view of the FLORIX robot during watering and QR scan test](images/6.jpeg)
-
-*Side view: FLORIX robot scanning the QR-tagged pot with the soil moisture sensor and water tube in action.*
-
 ![Front view of the FLORIX robot](images/7.jpeg)
 
 *Front view: ESP32-CAM, VL53L0X distance sensor, capacitive soil moisture sensor and water tube.*
