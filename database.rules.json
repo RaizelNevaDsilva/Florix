@@ -1,0 +1,21 @@
+{
+  "rules": {
+    "plantCareConfig": {
+      ".read": "auth != null",
+      ".write": false
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        "plants": {
+          "$plantId": {
+            ".validate": "newData.hasChildren(['name', 'threshold'])",
+            "name": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 60" },
+            "threshold": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 100" }
+          }
+        }
+      }
+    }
+  }
+}

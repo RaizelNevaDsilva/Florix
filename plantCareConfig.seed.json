@@ -1,0 +1,9 @@
+{
+  "succulent": { "label": "Succulent", "threshold": 20 },
+  "foliage": { "label": "Indoor foliage", "threshold": 40 },
+  "herb": { "label": "Herb", "threshold": 50 },
+  "flowering": { "label": "Flowering", "threshold": 50 },
+  "fern": { "label": "Fern", "threshold": 60 },
+  "vegetable": { "label": "Vegetable", "threshold": 55 },
+  "other": { "label": "Other", "threshold": 40 }
+}

@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Secrets: never upload these
+.env
+.env.*
+!.env.example
+secrets.h
+
+# Firebase CLI local files
+.firebase/
+.firebaserc
+firebase-debug.log*
+
+# Logs
+*.log
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
